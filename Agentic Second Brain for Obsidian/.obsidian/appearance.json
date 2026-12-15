@@ -1,0 +1,14 @@
+{
+  "accentColor": "#5f6163",
+  "theme": "system",
+  "cssTheme": "Minimal",
+  "translucency": false,
+  "nativeMenus": false,
+  "textFontFamily": "",
+  "baseFontSize": 17,
+  "baseFontSizeAction": false,
+  "monospaceFontFamily": "",
+  "showViewHeader": true,
+  "interfaceFontFamily": "",
+  "showRibbon": true
+}

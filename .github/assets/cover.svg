@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="490" viewBox="0 0 1440 490" role="img" aria-labelledby="title desc">
+<title id="title">Agentic Second Brain for Obsidian</title>
+<desc id="desc">An Obsidian vault template for notes and multi-agent workflows. Each task has its own Inputs, Work and Outputs.</desc>
+<defs>
+  <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+    <circle cx="1.8" cy="1.8" r="1.35" fill="#d0f5ea" opacity=".19"/>
+  </pattern>
+  <radialGradient id="halo" cx=".71" cy=".45" r=".5">
+   <stop stop-color="#174b4b"/><stop offset="1" stop-color="#0b222b"/>
+  </radialGradient>
+  <linearGradient id="bottom" x1="0" x2=".7" y1="0" y2="1">
+    <stop stop-color="#3e8490"/><stop offset="1" stop-color="#184552"/>
+  </linearGradient>
+  <linearGradient id="mid" x1="0" x2="1" y1=".1" y2="1">
+    <stop stop-color="#78ceb0"/><stop offset="1" stop-color="#207766"/>
+  </linearGradient>
+  <linearGradient id="top" x1="0" x2=".75" y1="0" y2=".9">
+    <stop stop-color="#fbffe6"/><stop offset="1" stop-color="#b3f4cd"/>
+  </linearGradient>
+  <path id="page" d="M-179 -8L-29 -87Q-11 -97 7 -88L172 -5Q190 4 172 14L22 93Q5 102 -13 93L-179 10Q-196 1 -179 -8Z"/>
+  <path id="crease" d="M-187 1v8q0 5 8 9l166 83q18 9 35 0l150 -79q9 -5 9 -10v-7L22 93Q5 102 -13 93Z"/>
+  <path id="plus" d="M-6 0H6M0 -6V6" fill="none" stroke="#b4ebd7" stroke-width="1.8"/>
+</defs>
+<rect width="1440" height="490" rx="24" fill="url(#halo)"/>
+<rect x="17" y="17" width="1406" height="456" rx="12" fill="url(#dots)"/>
+<g fill="#0b222b" opacity=".86"><rect x="54" y="82" width="666" height="336" rx="42"/></g>
+<g fill="none" stroke="#9de5cb" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" transform="translate(92 97)">
+  <path d="M0 0l20 -10 20 10 -20 10Z" fill="#9de5cb"/><path d="M0 10l20 10 20 -10M0 20l20 10 20 -10"/>
+</g>
+<text x="157" y="116" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="29" letter-spacing="1.2" font-weight="500" fill="#a8ecd1">for Obsidian</text>
+<g font-family="'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="100" letter-spacing="-3">
+  <text x="86" y="241" fill="#f8faf2">Agentic</text>
+  <text x="86" y="347" fill="#f8faf2">Second Brain<tspan fill="#a5f3c9">.</tspan></text>
+
+</g>
+<g transform="translate(1015,238)">
+  <g fill="none" stroke="#88c6b6" stroke-width="1.4" stroke-dasharray="5 7" opacity=".68">
+   <path d="M-187 -126v260M181 -126v260M-10 -200v383M4 -6v219"/>
+   <path d="M-269 -37L39 -198M-267 65L134 -145M-239 182L236 -68M-167 214L246 -4" opacity=".5"/>
+  </g>
+  <use href="#plus" x="-238" y="-146"/><use href="#plus" x="190" y="-174"/>
+  <use href="#plus" x="265" y="190"/><use href="#plus" x="-232" y="164"/>
+  <g transform="translate(0,102)" stroke="#a1dbe1" stroke-width="2">
+   <use href="#crease" fill="#163442"/><use href="#page" fill="url(#bottom)"/>
+   <g fill="none" opacity=".7" stroke-linecap="round" stroke-width="3">
+    <path d="M-133 9L-6 73L39 49M-95 9L-6 54L17 42M37 30l45 -24"/>
+   </g>
+  </g>
+  <g transform="translate(0,0)" stroke="#a2f1d5" stroke-width="2">
+   <use href="#crease" fill="#1c4c46"/><use href="#page" fill="url(#mid)"/>
+   <g fill="none" stroke-width="2.4" stroke-linecap="round"><path d="M-125 11L-7 71L53 40M-82 13L-7 52L18 39M-43 16L-7 34"/></g>
+  </g>
+  <g transform="translate(0,-102)" stroke="#e3ffeb" stroke-width="2">
+   <use href="#crease" fill="#6aaa9a"/><use href="#page" fill="url(#top)"/>
+   <g transform="matrix(.942 .48 -.94 .48 -6 2)" stroke="#134c45" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-39 -42h49l26 26v56q0 6 -6 6h-65q-6 0 -6 -6v-76q0 -6 6 -6Z"/>
+    <path d="M10 -41v26h25M-23 1H17M-23 21H7"/>
+   </g>
+  </g>
+  <g stroke="#aeebd5" stroke-width="1.6">
+    <path d="M164 -96h60M164 6h60M164 108h60"/><g fill="#b3f7d2"><circle cx="164" cy="-96" r="4"/><circle cx="164" cy="6" r="4"/><circle cx="164" cy="108" r="4"/></g>
+  </g>
+  <g fill="#d1f7e3" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="24" letter-spacing=".6">
+   <text x="239" y="-88">Outputs</text><text x="239" y="14">Work</text><text x="239" y="116">Inputs</text>
+  </g>
+</g>
+</svg>

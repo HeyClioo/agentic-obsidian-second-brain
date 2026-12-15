@@ -1,0 +1,5 @@
+# Keep upstream files byte-identical across platforms.
+**/.obsidian/plugins/**/main.js -text linguist-vendored
+**/.obsidian/plugins/**/styles.css -text linguist-vendored
+**/.obsidian/themes/**/theme.css -text linguist-vendored
+*.png binary

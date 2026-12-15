@@ -1,0 +1,106 @@
+# Only the files shipped with the empty template are tracked.
+*
+!*/
+!/.gitattributes
+!/.github/assets/cover.svg
+!/.github/assets/vault-en.png
+!/.github/assets/vault-zh.png
+!/.gitignore
+!/Agentic Second Brain for Obsidian/.obsidian/app.json
+!/Agentic Second Brain for Obsidian/.obsidian/appearance.json
+!/Agentic Second Brain for Obsidian/.obsidian/backlink.json
+!/Agentic Second Brain for Obsidian/.obsidian/canvas.json
+!/Agentic Second Brain for Obsidian/.obsidian/community-plugins.json
+!/Agentic Second Brain for Obsidian/.obsidian/core-plugins.json
+!/Agentic Second Brain for Obsidian/.obsidian/daily-notes.json
+!/Agentic Second Brain for Obsidian/.obsidian/graph.json
+!/Agentic Second Brain for Obsidian/.obsidian/hotkeys.json
+!/Agentic Second Brain for Obsidian/.obsidian/licenses/Agentic-Second-Brain-for-Obsidian.txt
+!/Agentic Second Brain for Obsidian/.obsidian/licenses/Minimal.txt
+!/Agentic Second Brain for Obsidian/.obsidian/licenses/calendar.txt
+!/Agentic Second Brain for Obsidian/.obsidian/licenses/dataview.txt
+!/Agentic Second Brain for Obsidian/.obsidian/licenses/obsidian-linter.txt
+!/Agentic Second Brain for Obsidian/.obsidian/licenses/obsidian-minimal-settings.txt
+!/Agentic Second Brain for Obsidian/.obsidian/licenses/obsidian-outliner.txt
+!/Agentic Second Brain for Obsidian/.obsidian/licenses/obsidian-tasks-plugin.txt
+!/Agentic Second Brain for Obsidian/.obsidian/plugins/calendar/data.json
+!/Agentic Second Brain for Obsidian/.obsidian/plugins/calendar/main.js
+!/Agentic Second Brain for Obsidian/.obsidian/plugins/calendar/manifest.json
+!/Agentic Second Brain for Obsidian/.obsidian/plugins/dataview/data.json
+!/Agentic Second Brain for Obsidian/.obsidian/plugins/dataview/main.js
+!/Agentic Second Brain for Obsidian/.obsidian/plugins/dataview/manifest.json
+!/Agentic Second Brain for Obsidian/.obsidian/plugins/dataview/styles.css
+!/Agentic Second Brain for Obsidian/.obsidian/plugins/obsidian-linter/data.json
+!/Agentic Second Brain for Obsidian/.obsidian/plugins/obsidian-linter/main.js
+!/Agentic Second Brain for Obsidian/.obsidian/plugins/obsidian-linter/manifest.json
+!/Agentic Second Brain for Obsidian/.obsidian/plugins/obsidian-linter/styles.css
+!/Agentic Second Brain for Obsidian/.obsidian/plugins/obsidian-minimal-settings/data.json
+!/Agentic Second Brain for Obsidian/.obsidian/plugins/obsidian-minimal-settings/main.js
+!/Agentic Second Brain for Obsidian/.obsidian/plugins/obsidian-minimal-settings/manifest.json
+!/Agentic Second Brain for Obsidian/.obsidian/plugins/obsidian-minimal-settings/styles.css
+!/Agentic Second Brain for Obsidian/.obsidian/plugins/obsidian-outliner/data.json
+!/Agentic Second Brain for Obsidian/.obsidian/plugins/obsidian-outliner/main.js
+!/Agentic Second Brain for Obsidian/.obsidian/plugins/obsidian-outliner/manifest.json
+!/Agentic Second Brain for Obsidian/.obsidian/plugins/obsidian-outliner/styles.css
+!/Agentic Second Brain for Obsidian/.obsidian/plugins/obsidian-tasks-plugin/data.json
+!/Agentic Second Brain for Obsidian/.obsidian/plugins/obsidian-tasks-plugin/main.js
+!/Agentic Second Brain for Obsidian/.obsidian/plugins/obsidian-tasks-plugin/manifest.json
+!/Agentic Second Brain for Obsidian/.obsidian/plugins/obsidian-tasks-plugin/styles.css
+!/Agentic Second Brain for Obsidian/.obsidian/templates.json
+!/Agentic Second Brain for Obsidian/.obsidian/themes/Minimal/manifest.json
+!/Agentic Second Brain for Obsidian/.obsidian/themes/Minimal/theme.css
+!/Agentic Second Brain for Obsidian/00-Inbox/.gitkeep
+!/Agentic Second Brain for Obsidian/01-Calendar/1-Daily/.gitkeep
+!/Agentic Second Brain for Obsidian/01-Calendar/2-Weekly/.gitkeep
+!/Agentic Second Brain for Obsidian/01-Calendar/3-Plans/.gitkeep
+!/Agentic Second Brain for Obsidian/02-Life/1-Vision/.gitkeep
+!/Agentic Second Brain for Obsidian/02-Life/2-Goal/.gitkeep
+!/Agentic Second Brain for Obsidian/02-Life/3-Strategy/.gitkeep
+!/Agentic Second Brain for Obsidian/02-Life/4-Decision/.gitkeep
+!/Agentic Second Brain for Obsidian/03-Area/1-Career/Business/.gitkeep
+!/Agentic Second Brain for Obsidian/03-Area/1-Career/Employment/.gitkeep
+!/Agentic Second Brain for Obsidian/03-Area/1-Career/Resources/.gitkeep
+!/Agentic Second Brain for Obsidian/03-Area/2-Finance/Investments/.gitkeep
+!/Agentic Second Brain for Obsidian/03-Area/2-Finance/Money Management/.gitkeep
+!/Agentic Second Brain for Obsidian/03-Area/2-Finance/Protection/.gitkeep
+!/Agentic Second Brain for Obsidian/03-Area/3-Growth/Cognition/.gitkeep
+!/Agentic Second Brain for Obsidian/03-Area/3-Growth/Communication/.gitkeep
+!/Agentic Second Brain for Obsidian/03-Area/3-Growth/Language/.gitkeep
+!/Agentic Second Brain for Obsidian/03-Area/3-Growth/Self-Management/.gitkeep
+!/Agentic Second Brain for Obsidian/03-Area/3-Growth/Values/.gitkeep
+!/Agentic Second Brain for Obsidian/03-Area/4-Health/Medical Care/.gitkeep
+!/Agentic Second Brain for Obsidian/03-Area/4-Health/Wellness/.gitkeep
+!/Agentic Second Brain for Obsidian/03-Area/5-Relationship/Family/.gitkeep
+!/Agentic Second Brain for Obsidian/03-Area/5-Relationship/Friendship/.gitkeep
+!/Agentic Second Brain for Obsidian/03-Area/5-Relationship/Knowledge/.gitkeep
+!/Agentic Second Brain for Obsidian/03-Area/5-Relationship/Professional Relationships/.gitkeep
+!/Agentic Second Brain for Obsidian/03-Area/5-Relationship/Romantic Relationships/.gitkeep
+!/Agentic Second Brain for Obsidian/03-Area/6-Daily Living/Appearance/.gitkeep
+!/Agentic Second Brain for Obsidian/03-Area/6-Daily Living/Digital Life/.gitkeep
+!/Agentic Second Brain for Obsidian/03-Area/6-Daily Living/Food/.gitkeep
+!/Agentic Second Brain for Obsidian/03-Area/6-Daily Living/Home/.gitkeep
+!/Agentic Second Brain for Obsidian/03-Area/6-Daily Living/Pets/.gitkeep
+!/Agentic Second Brain for Obsidian/03-Area/7-Leisure/Interests/.gitkeep
+!/Agentic Second Brain for Obsidian/03-Area/7-Leisure/Relaxation/.gitkeep
+!/Agentic Second Brain for Obsidian/03-Area/7-Leisure/Travel/.gitkeep
+!/Agentic Second Brain for Obsidian/04-Project/.gitkeep
+!/Agentic Second Brain for Obsidian/05-Note/.gitkeep
+!/Agentic Second Brain for Obsidian/06-Workspace/Task Template/Inputs/.gitkeep
+!/Agentic Second Brain for Obsidian/06-Workspace/Task Template/Outputs/.gitkeep
+!/Agentic Second Brain for Obsidian/06-Workspace/Task Template/Work/.gitkeep
+!/Agentic Second Brain for Obsidian/07-System/Agents/.gitkeep
+!/Agentic Second Brain for Obsidian/07-System/SOP/.gitkeep
+!/Agentic Second Brain for Obsidian/07-System/Skills/.gitkeep
+!/Agentic Second Brain for Obsidian/08-Extras/00-Attachments/.gitkeep
+!/Agentic Second Brain for Obsidian/08-Extras/01-Templates/.gitkeep
+!/Agentic Second Brain for Obsidian/08-Extras/02-Fonts/.gitkeep
+!/Agentic Second Brain for Obsidian/08-Extras/03-Others/.gitkeep
+!/Agentic Second Brain for Obsidian/08-Extras/04-Clippings/.gitkeep
+!/Agentic Second Brain for Obsidian/08-Extras/Excalidraw/Scripts/Downloaded/.gitkeep
+!/Agentic Second Brain for Obsidian/99-Archive/.gitkeep
+!/Agentic Second Brain for Obsidian/Start Here.md
+!/Agentic Second Brain for Obsidian/使用说明.md
+!/LICENSE
+!/README.md
+!/README.zh-CN.md
+!/THIRD-PARTY-NOTICES.md

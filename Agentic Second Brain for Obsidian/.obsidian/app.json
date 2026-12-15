@@ -1,0 +1,13 @@
+{
+  "attachmentFolderPath": "08-Extras/00-Attachments",
+  "trashOption": "local",
+  "newFileLocation": "folder",
+  "newFileFolderPath": "00-Inbox",
+  "alwaysUpdateLinks": true,
+  "promptDelete": true,
+  "showInlineTitle": true,
+  "readableLineLength": true,
+  "foldHeading": true,
+  "foldIndent": true,
+  "showUnsupportedFiles": false
+}
