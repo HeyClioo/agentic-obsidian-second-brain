@@ -2,7 +2,7 @@
 
 <p align="center"><strong>Let AI build on your knowledge.<br>Keep your own thinking in view.</strong></p>
 
-<p align="center"><b>English</b> · <a href="README.zh-CN.md">简体中文</a> &nbsp; | &nbsp; <a href="#quick-start">Start</a> · <a href="#folder-structure">Folders</a> · <a href="#faq">FAQ</a></p>
+<p align="center"><b>English</b> · <a href="README.zh-CN.md">简体中文</a> &nbsp; | &nbsp; <a href="https://agentic-obsidian-second-brain.vercel.app/">Website</a> · <a href="#quick-start">Start</a> · <a href="#folder-structure">Folders</a> · <a href="#faq">FAQ</a></p>
 
 **Agentic Second Brain for Obsidian** is a ready-to-use Obsidian vault template for personal knowledge management (PKM) and multi-agent workflows. Use selected Markdown notes as shared context for multiple AI agents and keep their work in separate task folders.
 

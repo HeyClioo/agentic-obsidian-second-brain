@@ -2,7 +2,7 @@
 
 <p align="center"><strong>让 AI 用得上你的积累，<br>也让你看得清自己的思考。</strong></p>
 
-<p align="center"><a href="README.md">English</a> · <b>简体中文</b> &nbsp; | &nbsp; <a href="#快速开始">快速开始</a> · <a href="#目录结构">目录</a> · <a href="#常见问题">问答</a></p>
+<p align="center"><a href="README.md">English</a> · <b>简体中文</b> &nbsp; | &nbsp; <a href="https://agentic-obsidian-second-brain.vercel.app/zh/">官网</a> · <a href="#快速开始">快速开始</a> · <a href="#目录结构">目录</a> · <a href="#常见问题">问答</a></p>
 
 **Agentic Second Brain for Obsidian** 是一套开箱即用的 Obsidian 第二大脑模板。你可以按目标、领域和项目整理个人知识库，让多个 AI Agent 共用选定的笔记作为上下文。AI 生成的文件按任务单独存放。
 
