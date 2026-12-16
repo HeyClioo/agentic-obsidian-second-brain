@@ -1,10 +1,16 @@
 <h1 align="center"><img src=".github/assets/cover.svg" width="100%" alt="Agentic Second Brain for Obsidian"></h1>
 
+<p align="center"><a href="README.md">English</a> · <b>简体中文</b> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a></p>
+
 <p align="center"><strong>让 AI 用得上你的积累，<br>也让你看得清自己的思考。</strong></p>
 
-<p align="center"><a href="README.md">English</a> · <b>简体中文</b> &nbsp; | &nbsp; <a href="https://agentic-obsidian-second-brain.vercel.app/zh/">官网</a> · <a href="#快速开始">快速开始</a> · <a href="#目录结构">目录</a> · <a href="#常见问题">问答</a></p>
+<p align="center"><strong><a href="https://github.com/HeyClioo/agentic-obsidian-second-brain/releases/download/v0.1.0/agentic-obsidian-second-brain-v0.1.0.zip">下载 ZIP</a></strong> · <a href="#快速开始">快速开始</a> · <a href="https://agentic-obsidian-second-brain.vercel.app/zh/">官网</a></p>
 
-**Agentic Second Brain for Obsidian** 是一套开箱即用的 Obsidian 第二大脑模板。你可以按目标、领域和项目整理个人知识库，让多个 AI Agent 共用选定的笔记作为上下文。AI 生成的文件按任务单独存放。
+**Agentic Second Brain for Obsidian** 是一套免费开源、开箱即用的 Obsidian 第二大脑模板。你可以按目标、领域和项目整理个人知识库，让多个 AI Agent 共用选定的笔记作为上下文。每项任务的草稿和成果单独存放，与个人笔记分开。
+
+<p align="center"><a href="#目录结构">65 个文件夹</a> · Minimal 主题 · 6 个插件<br>中英文独立指南 · <a href="#常见问题">常见问题</a></p>
+
+[![Obsidian 实际界面，左侧是展开的任务目录，右侧是中文使用说明。点击浏览交互式目录。](.github/assets/vault-zh.png)](https://agentic-obsidian-second-brain.vercel.app/zh/#vault)
 
 ## 设计愿景
 
@@ -21,23 +27,19 @@
 
 ## 快速开始
 
-随附 **Minimal 主题和 6 个社区插件**。中英文指南可分别阅读。只用 Markdown 写笔记时，可以保留安全模式。
-
-1. [**下载知识库 ZIP**](https://github.com/HeyClioo/agentic-obsidian-second-brain/releases/download/v0.1.0/agentic-obsidian-second-brain-v0.1.0.zip) 并解压。
+1. [**下载知识库 ZIP**](https://github.com/HeyClioo/agentic-obsidian-second-brain/releases/download/v0.1.0/agentic-obsidian-second-brain-v0.1.0.zip) 并解压，保留隐藏文件夹 `.obsidian`。
 2. 在 [Obsidian](https://obsidian.md/download) 选择「打开本地仓库」，选中 [**Agentic Second Brain for Obsidian**](Agentic%20Second%20Brain%20for%20Obsidian/) 文件夹。
-3. 打开 [**使用说明**](Agentic%20Second%20Brain%20for%20Obsidian/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.md)。如需使用社区插件，确认信任后再启用。
-
-![Obsidian 实际界面。左侧是个人知识库和任务目录，右侧是中文使用说明。](.github/assets/vault-zh.png)
+3. 打开 [**使用说明**](Agentic%20Second%20Brain%20for%20Obsidian/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.md)。只用 Markdown 写笔记时，可以保留安全模式。如需使用社区插件，确认信任后再启用。
 
 ## 常见问题
 
 ### 如何把 Obsidian 笔记用作 AI 上下文？
 
-选出与任务相关的 Markdown 文件，把路径提供给需要这些资料的 Agent。建议在工具中将原文设为只读。多个 Agent 可以共用一份原文，无需复制整套知识库。
+选出与任务相关的 Markdown 文件，把路径提供给需要这些资料的 Agent。如果工具支持，建议只授予读取原文的权限。多个 Agent 可以共用一份原文，无需复制整套知识库。
 
 ### 多 Agent 协作时，怎么把 AI 生成的内容和个人笔记分开？
 
-把自己的思考写在 `05-Note`。在 `06-Workspace` 中为每项任务复制一份 `Task Template`，让 Agent 把草稿写进各自的 `Work`，把待审阅的成果放进 `Outputs`。由你决定哪些内容值得写回笔记。
+把自己的思考写在 `05-Note`。在 `06-Workspace` 中为每项任务复制一份 `Task Template`，把副本改成任务名称。把任务资料放入 `Inputs`，让 Agent 把草稿写进 `Work`，把待审阅的成果放进 `Outputs`。由你决定哪些内容值得写回笔记。
 
 ### 需要安装 AI 插件才能用吗？
 
@@ -45,7 +47,7 @@
 
 ## 目录结构
 
-10 个一级目录，24 个二级目录。粗体为一级目录，缩进表示所属关系。Agent 任务模板多展开一层。
+10 个一级目录，24 个二级目录。粗体为一级目录，缩进表示所属关系。表中还列出了 `Task Template` 下的三个工作目录。
 
 | 目录层级 | 放什么 |
 | --- | --- |
@@ -71,9 +73,9 @@
 | **05-Note** | 个人笔记。保留自己的思考和可复用的知识 |
 | **06-Workspace** | Agent 工作区。每项任务单独建一个文件夹 |
 | └─ `Task Template` | 任务模板。复制后用任务名命名 |
-| 　├─ `Inputs` | 这次任务专用的资料。已有笔记可直接引用 |
-| 　├─ `Work` | Agent 生成的草稿、计算表等过程文件 |
-| 　└─ `Outputs` | Agent 提交给你审阅的成果 |
+| ├─ `Inputs` | 这次任务专用的资料。已有笔记可直接引用 |
+| ├─ `Work` | Agent 生成的草稿、计算表等过程文件 |
+| └─ `Outputs` | Agent 提交给你审阅的成果 |
 | **07-System** | 管理这套知识库时反复用到的规则和方法 |
 | ├─ `Agents` | Agent 的职责、工作范围和指令 |
 | ├─ `SOP` | 可重复执行的操作步骤和检查清单 |
@@ -161,15 +163,15 @@ Agentic Second Brain for Obsidian/
 └── 99-Archive/
 ```
 
-另有隐藏目录 `.obsidian`，存放主题、插件和库设置。
+隐藏目录 `.obsidian` 存放主题、插件和知识库设置。
 
 </details>
 
 ## 包含内容
 
 - **[分层空目录](#目录结构)**，含 7 个生活领域和可复制的任务工作区。
-- **Minimal 主题和 6 个社区插件**，包含 Calendar、Tasks、Dataview、Outliner、Linter 和 Minimal Theme Settings。
-- **[使用说明](Agentic%20Second%20Brain%20for%20Obsidian/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.md)**，含个人知识管理、多 Agent 协作、目录速查和插件设置。
+- **Minimal 主题和 6 个可选社区插件**，包括 Calendar、Tasks、Dataview、Outliner、Linter 和 Minimal Theme Settings。
+- **[中文指南](Agentic%20Second%20Brain%20for%20Obsidian/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.md)和[英文指南](Agentic%20Second%20Brain%20for%20Obsidian/Start%20Here.md)**，分别介绍个人知识管理、多 Agent 协作、目录结构和插件设置。
 
 请把日常使用的知识库保存在私人空间，公开分享前检查笔记、附件和配置。
 
