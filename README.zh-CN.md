@@ -27,6 +27,17 @@
 
 ## 快速开始
 
+### 让 AI 帮你安装
+
+把下面这句话发给能联网并操作本地文件的 AI 助手。
+
+```
+请按这份指南帮我安装 Obsidian 第二大脑模板。
+https://raw.githubusercontent.com/HeyClioo/agentic-obsidian-second-brain/main/INSTALL.md
+```
+
+### 手动安装
+
 1. [**下载知识库 ZIP**](https://github.com/HeyClioo/agentic-obsidian-second-brain/releases/download/v0.1.0/agentic-obsidian-second-brain-v0.1.0.zip) 并解压，保留隐藏文件夹 `.obsidian`。
 2. 在 [Obsidian](https://obsidian.md/download) 选择「打开本地仓库」，选中 [**Agentic Second Brain for Obsidian**](Agentic%20Second%20Brain%20for%20Obsidian/) 文件夹。
 3. 打开 [**使用说明**](Agentic%20Second%20Brain%20for%20Obsidian/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.md)。只用 Markdown 写笔记时，可以保留安全模式。如需使用社区插件，确认信任后再启用。

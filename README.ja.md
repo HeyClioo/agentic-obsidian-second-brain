@@ -27,6 +27,17 @@
 
 ## 使い方
 
+### AI にセットアップを頼む
+
+ファイルをダウンロードしてパソコンに保存できる AI アシスタントに、次の文を送ってください。
+
+```
+この手順で Obsidian に新しい保管庫を作ってください。
+https://raw.githubusercontent.com/HeyClioo/agentic-obsidian-second-brain/main/INSTALL.md
+```
+
+### 手動でセットアップする
+
 1. [**保管庫の ZIP をダウンロード**](https://github.com/HeyClioo/agentic-obsidian-second-brain/releases/download/v0.1.0/agentic-obsidian-second-brain-v0.1.0.zip)して展開します。隠しフォルダ `.obsidian` もそのまま残してください。
 2. [Obsidian](https://obsidian.md/download) で「**保管庫としてフォルダを開く**」を選び、展開した [**Agentic Second Brain for Obsidian**](Agentic%20Second%20Brain%20for%20Obsidian/) フォルダを指定します。
 3. 同梱のガイドは [**英語版**](Agentic%20Second%20Brain%20for%20Obsidian/Start%20Here.md) と [**中国語版（簡体字）**](Agentic%20Second%20Brain%20for%20Obsidian/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.md) の 2 種類です。Markdown ノートは制限モードのままでも書けます。コミュニティプラグインは信頼できるものだけを有効にしてください。

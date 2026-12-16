@@ -27,6 +27,17 @@
 
 ## 시작하기
 
+### AI에게 설치 요청하기
+
+인터넷에서 파일을 내려받아 내 컴퓨터에 저장할 수 있는 AI 도우미에게 아래 문장을 보내세요.
+
+```
+이 가이드에 따라 새 옵시디언 보관함을 만들어 주세요.
+https://raw.githubusercontent.com/HeyClioo/agentic-obsidian-second-brain/main/INSTALL.md
+```
+
+### 직접 설치하기
+
 1. [**보관함 ZIP 파일을 다운로드**](https://github.com/HeyClioo/agentic-obsidian-second-brain/releases/download/v0.1.0/agentic-obsidian-second-brain-v0.1.0.zip)하고 압축을 풉니다. 숨겨진 `.obsidian` 폴더도 그대로 두세요.
 2. [Obsidian](https://obsidian.md/download)에서 **보관함 폴더 열기**를 선택한 다음, 압축을 푼 [**Agentic Second Brain for Obsidian**](Agentic%20Second%20Brain%20for%20Obsidian/) 폴더를 엽니다.
 3. 보관함에는 [**영어 가이드**](Agentic%20Second%20Brain%20for%20Obsidian/Start%20Here.md)와 [**중국어 간체 가이드**](Agentic%20Second%20Brain%20for%20Obsidian/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.md)가 들어 있습니다. 제한 모드에서도 Markdown 노트를 작성할 수 있습니다. 커뮤니티 플러그인은 신뢰할 수 있는 것만 활성화하세요.

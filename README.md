@@ -27,6 +27,17 @@ Years from now, I want to open a note and understand why I made a decision and w
 
 ## Quick start
 
+### Install with AI
+
+Paste this into an AI assistant that can download files and save them on your computer.
+
+```
+Set up a new Obsidian vault for me using this guide.
+https://raw.githubusercontent.com/HeyClioo/agentic-obsidian-second-brain/main/INSTALL.md
+```
+
+### Manual setup
+
 1. [**Download the vault ZIP**](https://github.com/HeyClioo/agentic-obsidian-second-brain/releases/download/v0.1.0/agentic-obsidian-second-brain-v0.1.0.zip) and unzip it. Keep the hidden `.obsidian` folder.
 2. In [Obsidian](https://obsidian.md/download), choose **Open folder as vault** and select the [**Agentic Second Brain for Obsidian**](Agentic%20Second%20Brain%20for%20Obsidian/) folder.
 3. Open [**Start Here**](Agentic%20Second%20Brain%20for%20Obsidian/Start%20Here.md). You can write Markdown in Restricted mode. Enable community plugins only if you trust them.
