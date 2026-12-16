@@ -195,6 +195,12 @@ Agentic Second Brain for Obsidian/
 
 ## 자주 묻는 질문
 
+### 이미 사용 중인 보관함에도 적용할 수 있나요?
+
+먼저 템플릿을 별도의 보관함으로 열어 본 뒤 필요한 폴더와 정리 방식만 적용하세요. 기존 보관함에 내용을 복사하기 전에 백업하고 이름이 같은 폴더를 비교하세요. 기존 `.obsidian` 폴더를 덮어쓰지 말고 테마와 플러그인은 따로 설정하세요.
+
+GitHub의 **Use this template** 기능을 사용하거나 저장소를 복제한 경우, 이 저장소의 [.gitignore](.gitignore)는 템플릿에 포함된 파일만 추적하도록 설정되어 있습니다. 새로 만든 개인 노트는 기본적으로 추적되지 않습니다. 개인 노트를 Git으로 관리하려면 이 규칙을 확인하고 저장소를 비공개로 유지하세요.
+
 ### 옵시디언에 AI 플러그인을 설치해야 하나요?
 
 아니요. AI 구독이나 커뮤니티 플러그인 없이도 옵시디언에서 Markdown 노트를 작성할 수 있습니다. 템플릿에 AI 모델이나 에이전트 자동 실행 기능은 포함되어 있지 않습니다.
@@ -210,5 +216,7 @@ Agentic Second Brain for Obsidian/
 ---
 
 일상적으로 쓰는 보관함은 비공개로 유지하세요. 공유하기 전에 노트, 첨부 파일, 설정을 확인하고 신뢰할 수 있는 플러그인만 활성화하세요.
+
+**피드백** · 설치 문제, 폴더 구성 제안, 번역 수정은 [GitHub Issues](https://github.com/HeyClioo/agentic-obsidian-second-brain/issues)에 남겨 주세요. 문제를 보고할 때는 운영체제, Obsidian 버전, 재현 단계를 함께 적어 주세요.
 
 [MIT 라이선스](LICENSE) · [플러그인 및 테마 출처](THIRD-PARTY-NOTICES.md) · [플러그인 안전 정보](https://obsidian.md/help/plugin-security) · [↑ 맨 위로](#readme-top)

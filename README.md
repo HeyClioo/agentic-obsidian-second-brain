@@ -195,6 +195,12 @@ The hidden `.obsidian` folder holds the theme, plugins and vault settings.
 
 ## FAQ
 
+### Can I use this with an existing vault?
+
+Open the template as a separate vault first, then adopt only the folders and conventions you need. Before copying anything into your existing vault, back it up and compare folders with the same name. Keep your existing `.obsidian` settings; configure themes and plugins separately instead of replacing that folder.
+
+If you use GitHub's **Use this template** or clone this repository, its [.gitignore](.gitignore) tracks only the files shipped with the template. New personal notes are ignored by default. Review those rules if you want to use Git for your own notes, and keep that repository private.
+
 ### Do I need an AI plugin for Obsidian?
 
 No. You can write plain Markdown in Obsidian without an AI subscription or community plugins. The template includes no AI model or agent scheduler.
@@ -210,5 +216,7 @@ Copy `06-Workspace/Task Template` for each task and rename the copy. Place sourc
 ---
 
 Keep your working vault private. Check notes, attachments and settings before sharing a copy. Enable only plugins you trust.
+
+**Feedback** · Share installation problems, folder suggestions or translation corrections in [GitHub Issues](https://github.com/HeyClioo/agentic-obsidian-second-brain/issues). For problems, include your operating system, Obsidian version and steps to reproduce.
 
 [MIT license](LICENSE) · [Plugin and theme credits](THIRD-PARTY-NOTICES.md) · [Plugin safety](https://obsidian.md/help/plugin-security) · [↑ Back to top](#readme-top)

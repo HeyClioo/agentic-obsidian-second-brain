@@ -12,7 +12,7 @@
 
 ## 快速开始
 
-65 个文件夹 · Minimal · 6 个插件 · 双语指南
+65 个文件夹 · Minimal 主题 · 6 个可选插件 · 中英文指南
 
 ### 让 AI 帮你安装
 
@@ -195,6 +195,12 @@ Agentic Second Brain for Obsidian/
 
 ## 常见问题
 
+### 已经有 Obsidian 知识库，怎么接入？
+
+先把模板作为独立知识库打开，再按需采用其中的目录和组织方式。向现有知识库复制内容前，先备份并比较同名目录。保留原有的 `.obsidian` 设置，主题和插件单独配置，不要直接覆盖该文件夹。
+
+如果通过 GitHub 的 **Use this template** 或克隆仓库开始使用，本仓库的 [.gitignore](.gitignore) 只跟踪模板随附的文件，新增个人笔记默认会被忽略。如需用 Git 管理自己的笔记，请先检查这些规则，并保持该仓库私密。
+
 ### 需要安装 AI 插件才能用吗？
 
 不需要。直接用 Obsidian 就能写 Markdown 笔记，无需订阅 AI 服务或开启社区插件。模板不含 AI 模型或自动调度功能。
@@ -210,5 +216,7 @@ Agentic Second Brain for Obsidian/
 ---
 
 日常使用的知识库请保持私密。分享副本前检查笔记、附件和设置，只启用你信任的插件。
+
+**提交反馈** · 安装问题、目录使用建议和翻译纠错请提交 [GitHub Issue](https://github.com/HeyClioo/agentic-obsidian-second-brain/issues)。反馈问题时，请附上操作系统、Obsidian 版本和复现步骤。
 
 [MIT 许可](LICENSE) · [插件和主题来源](THIRD-PARTY-NOTICES.md) · [插件安全说明](https://obsidian.md/help/plugin-security) · [↑ 返回顶部](#readme-top)

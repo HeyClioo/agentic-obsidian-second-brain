@@ -12,7 +12,7 @@
 
 ## 使い方
 
-65 フォルダ · Minimal テーマ · プラグイン 6 種 · 英語・中国語ガイド
+65 フォルダ · Minimal テーマ · プラグイン 6 種（任意） · 英語・中国語ガイド
 
 ### AI にセットアップを頼む
 
@@ -35,7 +35,7 @@ https://raw.githubusercontent.com/HeyClioo/agentic-obsidian-second-brain/main/IN
 
 [![Obsidian のサイドバーにタスク用フォルダ、エディタに英語版ガイドを表示した画面。](.github/assets/vault-en.png)](https://agentic-obsidian-second-brain.vercel.app/#vault)
 
-**必要に応じて使えるプラグイン** · Calendar、Tasks、Dataview、Outliner、Linter 和 Minimal Theme Settings。
+**必要に応じて使えるプラグイン** · Calendar、Tasks、Dataview、Outliner、Linter、Minimal Theme Settings。
 
 ## このテンプレートに込めた思い
 
@@ -195,6 +195,12 @@ Agentic Second Brain for Obsidian/
 
 ## よくある質問
 
+### すでに使っている保管庫にも取り入れられますか？
+
+まずテンプレートを別の保管庫として開き、必要なフォルダや整理方法だけを取り入れてください。既存の保管庫にコピーする前に、バックアップを取り、同名のフォルダを比較します。既存の `.obsidian` フォルダは上書きせず、テーマやプラグインは個別に設定してください。
+
+GitHub の **Use this template** やクローンを使う場合、このリポジトリの [.gitignore](.gitignore) はテンプレートに同梱されたファイルだけを追跡対象にしています。新しい個人ノートは初期状態では追跡されません。自分のノートを Git で管理する場合は、このルールを確認し、リポジトリを非公開にしてください。
+
 ### Obsidian に AI プラグインを入れる必要はありますか？
 
 いいえ。AI の契約やコミュニティプラグインがなくても、Obsidian で Markdown ノートを書けます。AI モデルやエージェントの自動実行機能は含まれていません。
@@ -210,5 +216,7 @@ Agentic Second Brain for Obsidian/
 ---
 
 普段使う保管庫は非公開にし、共有前にノートや添付ファイル、設定を確認してください。信頼できるプラグインだけを有効にしましょう。
+
+**フィードバック** · インストールの問題、フォルダ構成への提案、翻訳の修正は [GitHub Issues](https://github.com/HeyClioo/agentic-obsidian-second-brain/issues) にお寄せください。問題を報告する際は、OS、Obsidian のバージョン、再現手順を添えてください。
 
 [MIT ライセンス](LICENSE) · [プラグインとテーマのクレジット](THIRD-PARTY-NOTICES.md) · [プラグインの安全性](https://obsidian.md/help/plugin-security) · [↑ 先頭に戻る](#readme-top)
